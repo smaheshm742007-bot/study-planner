@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>My Study Planner 📚</h1>
+    <p>Plan your study. Achieve your goals.</p>
+  </header>
+
+  <main>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+      <div class="card total-card">
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+      </div>
+
+      <div class="card completed-card">
+        <h3>Completed Tasks</h3>
+        <p id="completedTasks">0</p>
+      </div>
+
+      <div class="card pending-card">
+        <h3>Pending Tasks</h3>
+        <p id="pendingTasks">0</p>
+      </div>
+    </section>
+
+    <!-- Add Task -->
+    <section class="planner">
+      <h2>Add a Study Task</h2>
+
+      <form id="taskForm">
+        <label for="subject">Subject</label>
+        <input id="subject" type="text"
+          placeholder="e.g. Computer Networks" required>
+
+        <label for="task">Task</label>
+        <input id="task" type="text"
+          placeholder="e.g. Study Unit 1" required>
+
+        <label for="dueDate">Due Date</label>
+        <input id="dueDate" type="date" required>
+
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Task List -->
+    <section>
+      <h2>My Tasks</h2>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your tasks..."
+      >
+
+      <select id="statusFilter">
+        <option value="all">All Tasks</option>
+        <option value="completed">Completed Tasks</option>
+        <option value="pending">Pending Tasks</option>
+      </select>
+
+      <p id="emptyMessage">Your study tasks will appear here.</p>
+      <ul id="taskList"></ul>
+    </section>
+
+  </main>
+
+</body>
+</html>
